@@ -33,5 +33,5 @@ Chosen candidate: A. Saturation check: it avoids the bare-title crowd and the cr
 Criterion 1: "It is a complete, short, simple DIY scented candle recipe inspired by Mahogany Teakwood and built only from its public notes, and anything that is not one loses to any recipe on the subject." -> "DIY scented candle"
 Criterion 2: "It works the public notes faithfully: rich mahogany and black teakwood, dark oak and frosted lavender sit in a believable original blend rather than in a claimed copy of the proprietary formula." -> "original blend; public notes only"
 Criterion 3: "Its amounts are weighable and add up to a pourable candle: wax, fragrance load and wick size are clear, in grams or equally concrete units, with proportions that fill a vessel and set into a real candle." -> "total fill = 200 g + 20 g = 220 g"
-Criterion 4: "Its melting, mixing and pouring steps are followable by a first-timer, in order and without gaps, and it names a curing time." -> "Steps: 1) Weigh 200 g wax."
+Criterion 4: "Its melting, mixing and pouring steps are followable by a first-timer, in order and without gaps, and it names a curing time." -> "Steps: 1) Weigh 200 g wax"
 Criterion 5: "It close with one sound burn-safety note a maker should really follow, drawn from candle-making practice rather than filler." -> "Trim the wick to 5 mm before every burn"
