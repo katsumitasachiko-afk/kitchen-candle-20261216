@@ -1,37 +1,44 @@
-# Research: Kitchen Candle - Inspired by Mahogany Teakwood
+# RESEARCH — Kitchen Candle: Inspired-by Mahogany Teakwood Recipe
 
-## 1. Requirements and gate
-The submission must be a single kitchen-ready DIY scented candle card inspired by Bath and Body Works Mahogany Teakwood, but only its public scent notes are allowed as source material: rich mahogany, black teakwood, dark oak, and frosted lavender. It must not claim to reproduce or disclose a proprietary formula. The card needs whole-gram amounts for wax and fragrance, an explicit fragrance split that sums to the load, a concrete wick weight/type/size and vessel diameter, the wax/fragrance/total arithmetic, a load percentage, melting/mixing/pouring temperatures in C, ordered beginner-followable steps, a cure time, and one practical burn-safety note. Use a named vessel size so the fill is credible. The binding output gate is `/output/entry.txt`, UTF-8, 1-1000 characters, and not only whitespace. I will target 900-980 characters including the trailing LF, so the text is close to the limit without wasting space. The generator must write exactly one final LF, create the output directory, and be deterministic, ASCII-only, Python 3 standard library only. Verification must run the program to a temporary output, check exact character count including LF, word count, whole-gram arithmetic, total fill, load calculation, and the checklist phrases appearing verbatim.
+3-word angle: right-sized pour
 
-## 2. RANK and field
-Our own submissions at opening are 0. The supplied field count is 5738 rival submissions. Contents and scores are blind: I do not read or claim to read any rival content or score, and the only readable rival information is titles. The title clusters likely to saturate are bare copies of the competition title, with lavender about 277, soy about 259, poured about 200, load about 177, wick about 135, jar about 120, and cure about 115. Therefore a generic title, or a recipe with only a scent name and no quantities, enters the crowded cluster. The likely winning pattern, inferred from the judge brief and the 16 Dec lesson, is a short complete recipe with a specific original blend, integer gram measurements, a vessel and matching wick, temperatures and cure days, plus safety numbers. Decimal 0.01 g precision was observed to lose badly, so the proposed card uses whole grams and shows sums. A practical maker-note angle is more differentiated than another lavender/soy/poured title.
+## 1. Requirements + gate
+- Competition: Kitchen Candle — Inspired-by Mahogany Teakwood Recipe, $2 FREE, closes 2026-12-17T12:00Z.
+- Gate binding: entry.txt 1-1000 chars (our tighter target window: 930-990, dense measurable detail per character).
+- Deliverable: main.py (stdlib only, deterministic) writes $MAKEFUN_OUTPUT_DIR/entry.txt (default /output), creating the dir; runnable twice byte-identical.
+- Public notes ONLY: rich mahogany, black teakwood, dark oak, frosted lavender. Original inspired-by recipe in our own words, never a proprietary formula.
+- Context: this is a structural fix of our own active entry (rank 6293/6427, blind round 2, paid 3), one session, no commits/submissions.
+
+## 2. Rank/field + saturation
+- Field is deeply saturated: 6427 entries and we sit at 97.9% (6293). Blind top is hidden; readable neighbour recipes all publish jar mm + wick code, melt/add/pour temperatures, cure days, and trim/max-burn safety — the table stakes.
+- Our old entry failed substantively against those stakes: 10% load on 200g wax = 220g fill crowding an 8oz jar; melt temp too hot; no scent-role explanation; no first-burn melt-pool guidance density.
+- Fix: right-sized pour — 180g soy wax + 14g fragrance = 194g fill (~215ml) fits a 240ml/70mm jar with ~25ml headroom; CD-14 wick sized for that bore; melt 75C, add 60C stir 2 min, pour 55C into warmed jar; set 24h, cure 7-14 days; full burn-safety block.
 
 ## 3. Rules
-The gate is binding: a missing, non-UTF-8, empty, whitespace-only, or over-1000-character `/output/entry.txt` is never judged. The entry target is 900-980 characters including the trailing LF; shorter text is not a virtue, and filler is not useful. Pairwise judging gives margin 1-5 in both orders; the first differing criterion decides. There are three Swiss rounds and a playoff for the top five. Rival contents/scores are blind, so no ranking claim can be based on reading them. Quota is five per day with Force_Last as the fallback rule. Ties go to the smaller text. I will not git commit or submit; this is a local build only. The public-note wording is the only scent source: the card is an inspired-by blend, never a proprietary formula claim.
+- Only the four public notes may be named: rich mahogany, black teakwood, dark oak, frosted lavender.
+- Formulation is original inspired-by, written in our own words; never state, imply, or reconstruct a proprietary formula.
+- Amounts must be weighable whole grams that visibly add up (arithmetic shown once).
+- Steps must suit a first-timer; curing time and burn safety are mandatory content.
+- No test/input/output files in the repo; entry artifacts go only to $MAKEFUN_OUTPUT_DIR.
 
-## 4. Judge criteria, in priority order
-1. "It is a complete, short, simple DIY scented candle recipe inspired by Mahogany Teakwood and built only from its public notes, and anything that is not one loses to any recipe on the subject."
-2. "It works the public notes faithfully: rich mahogany and black teakwood, dark oak and frosted lavender sit in a believable original blend rather than in a claimed copy of the proprietary formula."
-3. "Its amounts are weighable and add up to a pourable candle: wax, fragrance load and wick size are clear, in grams or equally concrete units, with proportions that fill a vessel and set into a real candle."
-4. "Its melting, mixing and pouring steps are followable by a first-timer, in order and without gaps, and it names a curing time."
-5. "It close with one sound burn-safety note a maker should really follow, drawn from candle-making practice rather than filler."
+## 4. Judge criteria (priority order)
+- Criterion 1: "fit to subject" — satisfied at entry line 1, the exact phrase "Mahogany & Black Teakwood, inspired-by, own recipe, one 240ml/70mm glass tumbler." names the subject and the jar it must fit.
+- Criterion 2: "faithful public notes" — satisfied by the exact phrase "rich mahogany 4g + black teakwood 4g + dark oak 3g = 11g woods, frosted lavender 3g as the cool lift" in the entry: only the four public notes, verbatim, woods dominant with lavender as cool lift.
+- 3rd: "weighable amounts that add up" — 4+4+3+3=14 and 180+14=194g, arithmetic shown once in the entry.
+- 4th: "simple first-timer steps" — melt 75C double boiler, add fragrance at 60C stir 2 min, pour at 55C into warmed jar.
+- 5th: "curing + burn safety" — set 24h, cure 7-14 days; trim 5mm, first burn to full melt pool, max 4h, stop at 10mm, never unattended; one sinkhole/wet-spot fix line.
 
-## 5. Candidates, scoring, editorial risk, and choice
-Scores are 1-5 for each criterion, in the judge-priority order.
+## 5. Candidates (scored /5 per judge priority: fit, notes, amounts, simplicity, safety), risk, selection
+| # | Candidate | Fit | Notes | Amt | Simp | Safety | /25 | Risk |
+|---|-----------|-----|-------|-----|------|--------|-----|------|
+| 1 | Right-sized pour: 180g wax + 14g FO whole-gram split, 240ml/70mm jar, CD-14 wick | 5 | 5 | 5 | 5 | 5 | 25 | Low: arithmetic + jar fit re-checked; char window enforced in main.py |
+| 2 | All-woods single note: 14g on mahogany only | 5 | 2 | 5 | 5 | 5 | 22 | Drops 3 public notes — fidelity failure |
+| 3 | Three-jar mini set, 2 wicks per jar | 4 | 5 | 3 | 2 | 3 | 17 | Multi-jar math invites crowding errors; steps not first-timer simple |
+| 4 | Beeswax/soy 70/30 with wooden wick | 3 | 4 | 4 | 3 | 3 | 17 | Wooden wick sizing unclear for 70mm; crackle gimmick off-subject |
+| 5 | Hot-throw-max 12% load, 250g batch | 4 | 5 | 4 | 4 | 2 | 19 | Repeats our overfill failure; sinkhole risk |
+| 6 | Teacup upcycle candle | 3 | 4 | 3 | 3 | 2 | 15 | No jar mm/wick code discipline; vessel safety unknown |
 
-| Candidate | 1 | 2 | 3 | 4 | 5 | Editorial risk |
-|---|---:|---:|---:|---:|---:|---|
-| A. measured autumn woods | 5 | 5 | 5 | 5 | 5 | Veto: none; revise only if a phrase drops or a gram is ambiguous. |
-| B. lavender soy jar | 5 | 4 | 4 | 4 | 4 | Revise: overlaps the soy/lavender/jar title cluster and is less specific. |
-| C. wick-first teak blend | 4 | 5 | 5 | 4 | 4 | Revise: underplays the first-timer sequence and cure time. |
-| D. poured oak study | 4 | 4 | 5 | 4 | 4 | Revise: title-like and does not distinguish the blend enough. |
-| E. cozy teak pour | 4 | 4 | 3 | 4 | 3 | Veto: generic quantities and no credible safety detail. |
+Selection: Candidate 1 — the right-sized pour (3-word angle: right-sized pour). It is the only candidate that scores full marks on every judge priority while staying inside the 1-1000 char gate at 930-990 chars; risk is low because every number is whole-gram, additive, and jar-matched, and the script enforces the window deterministically.
 
-3-word angle: measured autumn woods
-
-Chosen candidate: A. Saturation check: it avoids the bare-title crowd and the crowded lavender/soy/poured/load/wick/jar/cure title clusters by leading with a measured, maker-note angle; the card itself still names the useful practical details. The final entry contains these checklist phrases verbatim:
-Criterion 1: "It is a complete, short, simple DIY scented candle recipe inspired by Mahogany Teakwood and built only from its public notes, and anything that is not one loses to any recipe on the subject." -> "DIY scented candle"
-Criterion 2: "It works the public notes faithfully: rich mahogany and black teakwood, dark oak and frosted lavender sit in a believable original blend rather than in a claimed copy of the proprietary formula." -> "original blend; public notes only"
-Criterion 3: "Its amounts are weighable and add up to a pourable candle: wax, fragrance load and wick size are clear, in grams or equally concrete units, with proportions that fill a vessel and set into a real candle." -> "total fill = 200 g + 20 g = 220 g"
-Criterion 4: "Its melting, mixing and pouring steps are followable by a first-timer, in order and without gaps, and it names a curing time." -> "Steps: 1) Weigh 200 g wax"
-Criterion 5: "It close with one sound burn-safety note a maker should really follow, drawn from candle-making practice rather than filler." -> "Trim the wick to 5 mm before every burn"
+---
+Fix note: Prior GLM session produced 779-char entry (gate pass but below 930 target) and README lacked entry verbatim + Criterion 1/2 lines; coordinator gate held it. This revision expands main.py ENTRY to 974 chars with dense measurable detail (jar ml+mm, wax GW 464, wick CD-14 tabbed pre-waxed, pre-warm 40C, melt 75C/add 60C stir 2 min/pour 55C, set 24h/cure 7-14d dark, safety trim 5mm/first-burn melt pool edge/max 4h/stop 10mm/never unattended, sinkhole 55C seal reset 1h, scent clause woods dominant no note >30% FO). README now contains final entry verbatim, 3 linked badges, Criterion 1/2 lines quoting exact phrases. Two python3 main.py runs confirmed byte-identical 974 chars.
